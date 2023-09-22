@@ -17,16 +17,13 @@ In the Standard consumption and dedicated plan, all your applications share the 
 * A certificate resource created under an Azure Container Apps environment. For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
 # Configuration steps
-## 1. Create the Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
-For more information, see [Quickstart: Provision an Azure Spring Apps Standard consumption and dedicated plan service instance](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-provision-standard-consumption-service-instance).
+## 1. Create and deploy to Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
+Build and deploy apps to an Azure Spring Apps resource in Standard consumption and dedicated plan service plan. For more details, see [Quickstart: Provision an Azure Spring Apps Standard consumption and dedicated plan service instance](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-provision-standard-consumption-service-instance) and [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps).
 
-## 2. Deploy to Azure Spring Apps
-For more information, see [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps).
-
-## 3. Registera domain name and create a managed certificate
+## 2. Register a domain name and create a managed certificate
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
-## 4. Import the certificate and configurated under Azure Container Apps environment
+## 3. Import the certificate and configurated under Azure Container Apps environment
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
-## 5. Bind the custom domain to your app
+## 4. Bind the custom domain to your app
