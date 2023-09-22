@@ -16,16 +16,17 @@ In the Standard consumption and dedicated plan, all your applications share the 
 * A domain name registered in the DNS registry as provided by a web hosting or domain provider.
 * A certificate resource created under an Azure Container Apps environment. For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
-# 1. Create the Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
+# Configuration steps
+## 1. Create the Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
 For more information, see [Quickstart: Provision an Azure Spring Apps Standard consumption and dedicated plan service instance](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-provision-standard-consumption-service-instance).
 
-# 2. Deploy to Azure Spring Apps
+## 2. Deploy to Azure Spring Apps
 For more information, see [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps).
 
-# 3. Registera domain name and create a managed certificate
+## 3. Registera domain name and create a managed certificate
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
-# 4. Import the certificate and configurated under Azure Container Apps environment
+## 4. Import the certificate and configurated under Azure Container Apps environment
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
-# 5. Bind the custom domain to your app
+## 5. Bind the custom domain to your app
