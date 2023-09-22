@@ -5,6 +5,7 @@ Azure Spring App has multiple hosting options and plans: Basic, Standard, Enterp
 <img width="922" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/bcee9ca1-425a-4e2c-829f-52ed94cba8a8">
 
 In the Standard consumption and dedicated plan, all your applications share the same virtual network in the same Azure Container Apps environment which will allow managed certificate configuration. The following diagram shows the architecture of a virtual network in Azure Spring Apps:
-<img width="594" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/d9876eb1-1b6b-4f1d-a8b9-f1be92d71c05">
+
+> > <img width="594" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/d9876eb1-1b6b-4f1d-a8b9-f1be92d71c05">
 
 
