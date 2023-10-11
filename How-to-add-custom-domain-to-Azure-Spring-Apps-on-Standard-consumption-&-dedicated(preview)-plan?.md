@@ -20,8 +20,14 @@ In the Standard consumption and dedicated plan, all your applications share the 
 ## 1. Create and deploy to Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
 Build and deploy apps to an Azure Spring Apps resource in Standard consumption and dedicated plan service plan. For more details, see [Quickstart: Provision an Azure Spring Apps Standard consumption and dedicated plan service instance](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-provision-standard-consumption-service-instance) and [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps).
 
+<img width="409" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/897cd3f0-ceba-4321-a964-c0eee3e131b9">
+
+<img width="424" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/3db88b7e-910d-4cd3-be9f-7474dbc6afad">
+
 ## 2. Register a domain name and create a managed certificate
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
+<img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/1581c3f1-8c5f-4041-9b19-61588a0c9388">
+<img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
 ## 3. Import the certificate and configurated under Azure Container Apps environment
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
