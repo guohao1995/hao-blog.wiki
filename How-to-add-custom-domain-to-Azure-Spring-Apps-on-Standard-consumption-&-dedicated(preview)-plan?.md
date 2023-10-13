@@ -25,7 +25,7 @@ Build and deploy apps to an Azure Spring Apps resource in Standard consumption a
 <img width="424" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/3db88b7e-910d-4cd3-be9f-7474dbc6afad">
 
 ## 2. Register a domain name and create a managed certificate
-For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
+If you already have a custom domain and certificated exported as .pfx file from third party, you can skip this step. For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
@@ -35,9 +35,13 @@ Configurate the certificate and create a key vault. For more details, please ref
 
 <img width="1145" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/756fb517-84c9-4b93-81a5-99ce4716d867">
 
-
+## 3. Export the certificate and configurated under Azure Container Apps environment
 
 ## 3. Import the certificate and configurated under Azure Container Apps environment
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
+Please use Azure CLI to upload the certificate, for more details, please refer to [az containerapp env certificate | Microsoft Learn](https://learn.microsoft.com/en-us/cli/azure/containerapp/env/certificate?view=azure-cli-latest#az-containerapp-env-certificate-upload(containerapp))
+`az containerapp env certificate upload -g MyResourceGroup --name MyEnvironment --certificate-file MyFilepath`
+Please refer to the wiki of [export the certificate with password](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/export-app-service-certificate-and-set-up-a-password/ba-p/3731559) and configurated under Azure Container Apps environment
+<img width="930" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/3c971751-cff7-4820-91c6-c12312613210">
 
 ## 4. Bind the custom domain to your app
