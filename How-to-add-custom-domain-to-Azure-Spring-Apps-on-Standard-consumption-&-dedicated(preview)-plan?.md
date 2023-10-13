@@ -29,7 +29,10 @@ For more information, see [Add certificate in Container App](https://learn.micro
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
+Configurate the certificate and create a key vault. For more details, please refer to [here](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal#store-certificate-in-azure-key-vault) <img width="1153" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/fd6cf3cc-2545-41ce-9284-94041329b79d">
+
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/1581c3f1-8c5f-4041-9b19-61588a0c9388">
+
 
 
 ## 3. Import the certificate and configurated under Azure Container Apps environment
