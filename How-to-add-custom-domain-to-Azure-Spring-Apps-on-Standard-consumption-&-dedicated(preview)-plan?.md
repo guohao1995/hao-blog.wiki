@@ -17,11 +17,11 @@ a. Create an App Service domain referring to [Custom domain - Azure App Service 
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
-b. Create an azure app service certificate and configurate it referring to [Add and manage App Service certificates - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal)
+b. Create an azure app service certificate and configurate it referring to [Export an App Service certificate - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal)
 
 <img width="987" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/c4f0eccc-56a8-477b-9bd7-3da382f15cd1">
 
-c. Export the certificate. You can export the certificate as a PFX file in Azure Portal referring to https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal#export-an-app-service-certificate.
+c. Export the certificate. You can export the certificate as a PFX file in Azure Portal referring to [Add and manage App Service certificates - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal#export-an-app-service-certificate)
 
 <img width="1153" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/e06cc2a0-6072-4985-bb8c-4b60a3218790">
 
