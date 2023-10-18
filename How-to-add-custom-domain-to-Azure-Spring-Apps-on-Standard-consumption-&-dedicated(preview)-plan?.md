@@ -8,14 +8,6 @@ In the Standard consumption and dedicated plan, all your applications share the 
 
 <img width="594" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/d9876eb1-1b6b-4f1d-a8b9-f1be92d71c05">
 
-# Prerequisites
-* An Azure subscription. If you don't have a subscription, create a [free account](https://azure.microsoft.com/free/) before you begin.
-* [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
-* An Azure Spring Apps Standard consumption and dedicated plan service instance. For more information, see [Quickstart: Provision an Azure Spring Apps Standard consumption and dedicated plan service instance](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-provision-standard-consumption-service-instance).
-* A Spring app deployed to Azure Spring Apps. For more information, see [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps).
-* A domain name registered in the DNS registry as provided by a web hosting or domain provider.
-* A certificate resource created under an Azure Container Apps environment. For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
-
 # Configuration steps
 ## 1. Create and deploy to Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
 Build and deploy apps to an Azure Spring Apps resource in Standard consumption and dedicated plan service plan. For more details, see [Quickstart: Provision an Azure Spring Apps Standard consumption and dedicated plan service instance](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-provision-standard-consumption-service-instance) and [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps).
@@ -28,7 +20,7 @@ Build and deploy apps to an Azure Spring Apps resource in Standard consumption a
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 If you are using a custom domain and certification from third party, you can skip this step. As we may not be able to use the managed certificate for Azure Spring App on Standard consumption & dedicated(preview) plan. We would suggest creating App service custom domain, App Service certificate and configurate it before import to Azure Spring Apps. 
 
-a. create an App Service custom domain. For more details https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-buy-domain
+a. Create an App Service domain. For more details https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-buy-domain
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
