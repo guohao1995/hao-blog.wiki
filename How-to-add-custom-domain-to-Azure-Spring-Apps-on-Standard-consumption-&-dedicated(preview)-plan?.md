@@ -17,11 +17,9 @@ a. Create an App Service domain referring to [Custom domain - Azure App Service 
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
-<img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/1581c3f1-8c5f-4041-9b19-61588a0c9388">
-
 b. Create an azure app service certificate and configurate it referring to [Add and manage App Service certificates - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal)
 
-<img width="605" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/136a8d70-e3c2-4107-acb7-4fc582ff076e">
+<img width="987" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/c4f0eccc-56a8-477b-9bd7-3da382f15cd1">
 
 c. Export the certificate. You can export the certificate as a PFX file in Azure Portal.
 
