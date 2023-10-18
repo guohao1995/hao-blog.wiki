@@ -21,11 +21,9 @@ b. Create an azure app service certificate and configurate it referring to [Add 
 
 <img width="987" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/c4f0eccc-56a8-477b-9bd7-3da382f15cd1">
 
-c. Export the certificate. You can export the certificate as a PFX file in Azure Portal.
+c. Export the certificate. You can export the certificate as a PFX file in Azure Portal referring to https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal#export-an-app-service-certificate.
 
 <img width="1153" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/e06cc2a0-6072-4985-bb8c-4b60a3218790">
-
-<img width="648" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/41d9b801-df18-405b-aee8-89b7ed250a17">
 
 You can setup a password when export App Service Certificate by following the instructions in [Export App Service Certificate and set up a password (microsoft.com)](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/export-app-service-certificate-and-set-up-a-password/ba-p/3731559)
 
