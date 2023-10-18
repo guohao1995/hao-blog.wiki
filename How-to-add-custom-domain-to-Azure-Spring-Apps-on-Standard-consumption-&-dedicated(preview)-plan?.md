@@ -2,7 +2,6 @@ This article shows you steps of how to add custom domain to Azure Spring Apps ho
 
 # Introduction
 Azure Spring App has multiple hosting options and plans: Basic, Standard, Enterprise, and Standard consumption & dedicated(preview). Currently, Managed Certificate (Preview) feature is not supported in all Azure Spring Apps service plan yet. However, we still can add custom domain and certificate in Azure to the Spring Apps hosting on Standard consumption & dedicated(preview) plan.
-<img width="922" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/bcee9ca1-425a-4e2c-829f-52ed94cba8a8">
 
 # Configuration steps
 ## 1. Create and deploy to Azure Spring Apps resource in Standard consumption and dedicated plan service plan. 
