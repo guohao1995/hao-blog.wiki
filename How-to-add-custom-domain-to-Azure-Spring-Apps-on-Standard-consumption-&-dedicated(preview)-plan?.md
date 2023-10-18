@@ -28,15 +28,23 @@ Build and deploy apps to an Azure Spring Apps resource in Standard consumption a
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 If you are using a custom domain and certification from third party, you can skip this step. As we may not be able to use the managed certificate for Azure Spring App on Standard consumption & dedicated(preview) plan. We would suggest creating App service custom domain, App Service certificate and configurate it before import to Azure Spring Apps. 
 
-For more details https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-buy-domain
+a. create an App Service custom domain. For more details https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-buy-domain
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/1581c3f1-8c5f-4041-9b19-61588a0c9388">
 
-buy azure app service certificate https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal
+b. Create an azure app service certificate and configurate it. https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal
 
 <img width="605" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/136a8d70-e3c2-4107-acb7-4fc582ff076e">
+
+c. Export the certificate. You can export the certificate as a PFX file in Azure Portal.
+
+<img width="1153" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/e06cc2a0-6072-4985-bb8c-4b60a3218790">
+
+<img width="648" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/41d9b801-df18-405b-aee8-89b7ed250a17">
+
+You can setup a password when export App Service Certificate by following the instructions in [Export App Service Certificate and set up a password (microsoft.com)](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/export-app-service-certificate-and-set-up-a-password/ba-p/3731559)
 
 ## 3. Import and configurated the certificate
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
