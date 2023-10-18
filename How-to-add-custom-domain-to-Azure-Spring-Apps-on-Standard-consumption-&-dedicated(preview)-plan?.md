@@ -26,15 +26,19 @@ Build and deploy apps to an Azure Spring Apps resource in Standard consumption a
 
 ## 2. Register a domain name and create a managed certificate
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
-buy custom domain https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-buy-domain
+If you are using a custom domain and certification from third party, you can skip this step. As we may not be able to use the managed certificate for Azure Spring App on Standard consumption & dedicated(preview) plan. We would suggest creating App service custom domain, App Service certificate and configurate it before import to Azure Spring Apps. 
+
+For more details https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-buy-domain
+
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/49cc88fe-0755-452c-af49-b34ebfc9a5bf">
 
 <img width="441" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/1581c3f1-8c5f-4041-9b19-61588a0c9388">
+
 buy azure app service certificate https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate?tabs=portal
 
 <img width="605" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/136a8d70-e3c2-4107-acb7-4fc582ff076e">
 
-## 3. Import the certificate and configurated under Azure Container Apps environment
+## 3. Import and configurated the certificate
 For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
 
 ## 4. Bind the custom domain to your app
