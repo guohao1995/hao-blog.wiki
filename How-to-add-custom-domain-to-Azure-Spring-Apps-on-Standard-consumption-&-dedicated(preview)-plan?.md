@@ -49,7 +49,7 @@ For the App Service custom domain, we can check the DNS zone resource in the sam
 <img width="1159" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/fcbe638f-4a50-4bed-afb0-d6c3654c31b0">
 
 ## 4. Bind the custom domain to your app
-Please navigate to the application of Azure Spring Apps in Azure Portal, if you did not create and deploy your app, please refer to [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps) for more details.  we created previously in Azure Portal, add the certificated with password which we exported in Step 2 or from third party as shown below.
+Please navigate to the application of Azure Spring Apps in Azure Portal, if you did not create and deploy your app, please refer to [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps) for more details. Please add the custom domain name and certificate (from Container Apps Environment) in Azure Portal as shown below.
 
 <img width="1156" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/202f6900-08f8-4f9b-b543-ca1bd2fb4c73">
 
