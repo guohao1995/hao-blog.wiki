@@ -47,6 +47,10 @@ c. Export the certificate. You can export the certificate as a PFX file in Azure
 You can setup a password when export App Service Certificate by following the instructions in [Export App Service Certificate and set up a password (microsoft.com)](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/export-app-service-certificate-and-set-up-a-password/ba-p/3731559)
 
 ## 3. Import and configurated the certificate
-For more information, see [Add certificate in Container App](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates).
+Please navigate to the Container App Environment we created previously in Azure Portal, add the certificated with password which we exported in Step 2 or from third party as shown below.
+
+<img width="1161" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/b769e354-8829-4978-9a1f-6ee1be1c1c4b">
+
+If you did not set up password in Step 2, we can use Azure CLI to import this certificate. For more details, please refer to [az containerapp env certificate | Microsoft Learn](https://learn.microsoft.com/en-us/cli/azure/containerapp/env/certificate?view=azure-cli-latest#az-containerapp-env-certificate-upload).
 
 ## 4. Bind the custom domain to your app
