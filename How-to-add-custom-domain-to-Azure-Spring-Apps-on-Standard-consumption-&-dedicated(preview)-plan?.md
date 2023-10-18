@@ -55,4 +55,14 @@ If you did not set up password in Step 2, we can use Azure CLI to import this ce
 
 `az containerapp env certificate upload -g MyResourceGroup --name MyEnvironment --certificate-file MyFilepath`
 
+Once validation and add succeeds, please use the DNS provider that is hosting your domain, create DNS records based on the Hostname record type you selected using the values shown in the Domain validation section. The records point the domain to your container app and verify that you own it. For the App Service custom domain, we can check the DNS zone resource in the same resource group with App Service Domain. [Custom domain names and certificates in Azure Container Apps | Microsoft Learn](https://learn.microsoft.com/en-us/azure/container-apps/custom-domains-certificates#environment)
+
+For the App Service custom domain, we can check the DNS zone resource in the same resource group with App Service Domain. Now please navigate to the Custom DNS suffix (Preview) in Container Apps environment page as shown below and 
+<img width="839" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/2f7fa49a-bee6-41dd-919d-f9b3c4c144cb">
+
+<img width="945" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/0a272f76-7c33-4a6b-8e8d-0e04534bbcdc">
+
 ## 4. Bind the custom domain to your app
+Please navigate to the application of Azure Spring Apps in Azure Portal, if you did not create and deploy your app, please refer to [Quickstart: Build and deploy apps to Azure Spring Apps](https://learn.microsoft.com/en-us/azure/spring-apps/quickstart-deploy-apps) for more details.  we created previously in Azure Portal, add the certificated with password which we exported in Step 2 or from third party as shown below.
+
+<img width="1156" alt="image" src="https://github.com/guohao1995/hao-blog/assets/49539832/202f6900-08f8-4f9b-b543-ca1bd2fb4c73">
